@@ -1,6 +1,6 @@
 {
   "globalHeaders": {
-    "Content-Security-Policy": "default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests",
+    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
@@ -9,9 +9,23 @@
     "Cross-Origin-Opener-Policy": "same-origin"
   },
   "routes": [
-    { "route": "/Samarth_Patel_Resume.pdf", "headers": { "Content-Disposition": "attachment; filename=\"Samarth_Patel_Resume.pdf\"" } }
+    {
+      "route": "/Samarth_Patel_Resume.pdf",
+      "headers": {
+        "Content-Disposition": "inline; filename=\"Samarth_Patel_Resume.pdf\""
+      }
+    },
+    {
+      "route": "/Samarth_Patel_Resume.docx",
+      "headers": {
+        "Content-Disposition": "attachment; filename=\"Samarth_Patel_Resume.docx\""
+      }
+    }
   ],
-  "responseOverrides": {
-    "404": { "redirect": "/", "statusCode": 302 }
+  "mimeTypes": {
+    ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    ".webp": "image/webp",
+    ".mp4": "video/mp4",
+    ".woff2": "font/woff2"
   }
 }

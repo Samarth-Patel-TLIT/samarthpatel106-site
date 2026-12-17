@@ -4,7 +4,9 @@ My portfolio site. It's a static page hosted on Azure Static Web Apps (Free plan
 
 ```
 site/                       the website (served as-is, no build step)
-  index.html  app.js  Samarth_Patel_Resume.pdf
+  index.html  style.css  app.js  match.js  rack.js  lab.js  lab.css
+  Samarth_Patel_Resume.pdf  Samarth_Patel_Resume.docx
+  vendor/  videos/          local font, 3D library, licenses and silent project videos
   staticwebapp.config.json  security headers (CSP, HSTS, frame blocking)
 infra/                      Terraform: resource group, Static Web App, custom domains
 .github/workflows/
@@ -95,6 +97,12 @@ curl -sI https://www.samarthpatel106.com | grep -iE "strict-transport|content-se
 - **Edit the site:** change files in `site/`, open a pull request, and the workflow comments a preview URL. Merge to publish.
 - **Change infrastructure:** edit `infra/`, open a PR (fmt + validate run), then `terraform apply` locally.
 - **Never commit** `terraform.tfvars`, `*.tfstate`, or the deployment token. `.gitignore` already excludes the first two.
+
+### Portfolio checks
+
+Run `node test-match.cjs` to check how the role matcher handles job descriptions. The matcher runs in the browser.
+
+Keep the résumé dialog in `site/index.html` in sync with both downloads. Check `/#resume`, `/#lab`, `/#match`, each project video and the interactive rack on the Azure preview before publishing.
 
 ### Next steps (optional)
 - Move Terraform state to an Azure Storage backend so it isn't only on one laptop.
