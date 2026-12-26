@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azure VMs and single sign-on for three apps | Samarth Patel</title>
+<meta name="description" content="At Wolters Kluwer, I provision Azure VMs and set up single sign-on for Salesforce, Five9 and NinjaOne through Microsoft Entra ID.">
+<meta property="og:title" content="Azure VMs and single sign-on for three apps | Samarth Patel">
+<meta property="og:description" content="At Wolters Kluwer, I provision Azure VMs and set up single sign-on for Salesforce, Five9 and NinjaOne through Microsoft Entra ID.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.samarthpatel106.com/work/azure-identity/">
+<link rel="canonical" href="https://www.samarthpatel106.com/work/azure-identity/">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/vendor/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/edition.css">
+<link rel="stylesheet" href="/graphite.css">
+<link rel="stylesheet" href="/cases.css">
+<script src="/nav.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/mark.svg" width="32" height="32" alt=""><span>Samarth Patel</span></a>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="ico" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button>
+<nav id="nav"><a href="/#work" aria-current="true">Work</a><a href="/#approach">How I think</a><a href="/#experience">Experience</a><a href="/#projects">Projects</a><a href="/#match">Match a role</a></nav>
+<a class="small contact" href="/#resume">Résumé</a>
+</div></header>
+<main id="main" class="wrap case">
+<div class="case-links">
+<a class="link" href="/#work">← Selected work</a>
+<a class="film" href="#diagram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 7 12 1l11 6-11 6zM2 12l10 5.5L22 12M2 17l10 5.5L22 17"/></svg>View diagram</a>
+</div>
+<div class="case-head"><span class="kicker">Wolters Kluwer / Azure and identity</span>
+<h1>Azure VMs and single sign‑on for three apps</h1>
+<p>I provision and support Azure virtual machines. I also set up single sign-on (SSO) for Salesforce, Five9 and NinjaOne through Microsoft Entra ID.</p></div>
+<dl class="case-facts">
+<div><dt>Role</dt><dd>Systems Engineer</dd></div>
+<div><dt>Cloud</dt><dd>Azure</dd></div>
+<div><dt>Identity provider</dt><dd>Microsoft Entra ID</dd></div>
+</dl>
+<section><h2>Provisioning and troubleshooting</h2>
+<p>When I provision a VM, I configure its virtual network and attach storage. If the VM loses connectivity or a service fails, I diagnose the problem.</p></section>
+<section class="wide" id="diagram"><h2>Azure resources and app access</h2>
+<div class="figure azure-map">
+<svg viewBox="0 0 380 300" role="img" aria-label="Azure virtual machine with attached storage and a virtual network.">
+  <defs>
+    <pattern id="network-grid" width="24" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 6 12 0 24 6 12 12Z" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width=".8"/>
+    </pattern>
+    <pattern id="hatching" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 5 0" stroke="currentColor" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <text class="map-title" x="24" y="34">Azure provisioning</text>
+  <path d="M24 50H356" stroke="currentColor" opacity=".24"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+    <!-- The network plane, disk and VM are drawn apart to label each resource. -->
+    <path d="M24 234 102 195 180 234 102 273Z" fill="url(#network-grid)"/>
+    <path d="M60 137 46 145V209L60 216 102 237 144 216" stroke="var(--hot)" stroke-width="2.5"/>
+    <g fill="var(--hot)" stroke="none">
+      <circle cx="60" cy="216" r="4"/><circle cx="144" cy="216" r="4"/><circle cx="102" cy="237" r="4"/>
+    </g>
+    <path d="M62 179V199a40 13 0 0 0 80 0V179" fill="var(--soft)"/>
+    <path d="M62 189a40 13 0 0 0 80 0"/>
+    <ellipse cx="102" cy="179" rx="40" ry="13" fill="var(--soft)"/>
+    <ellipse cx="102" cy="179" rx="20" ry="6" stroke="var(--hot)"/>
+    <path d="M102 145V179" stroke="var(--hot)" stroke-width="2.5"/>
+    <path d="M60 91 102 70 144 91V137L102 158 60 137Z" fill="var(--soft)"/>
+    <path d="M102 112 144 91V137L102 158Z" fill="url(#hatching)"/>
+    <path d="M60 91 102 112V158"/>
+    <path d="M80 91 102 80 124 91 102 102Z" fill="var(--hot)" stroke="none"/>
+    <path d="M70 111 92 122M70 120 84 127" stroke-width="3"/>
+    <path d="M144 102H200M142 179H200M180 234H200" stroke-width="1.2"/>
+  </g>
+  <circle cx="144" cy="102" r="3"/><circle cx="142" cy="179" r="3"/><circle cx="180" cy="234" r="3"/>
+  <text x="212" y="108">Virtual machine</text>
+  <text x="212" y="185">Attached storage</text>
+  <text x="212" y="240">Virtual network</text>
+</svg>
+<svg viewBox="0 0 380 300" role="img" aria-label="Microsoft Entra ID provides single sign-on for Salesforce, Five9 and NinjaOne.">
+  <text class="map-title" x="24" y="34">Single sign-on</text>
+  <path d="M24 50H356" stroke="currentColor" opacity=".24"/>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M121 170H219M160 170V112Q160 102 170 102H219M160 170V228Q160 238 170 238H219" stroke="var(--hot)" stroke-width="2.5"/>
+    <circle cx="160" cy="170" r="4.5" fill="var(--hot)"/>
+    <path d="M29 170 75 124 121 170 75 216Z" stroke="currentColor" stroke-width="1.6"/>
+    <path d="M38 170 75 133 112 170 75 207Z" fill="currentColor"/>
+    <circle cx="75" cy="164" r="10" fill="var(--soft)"/>
+    <path d="M71 169H79L82 187H68Z" fill="var(--soft)"/>
+    <g fill="var(--soft)" stroke="currentColor" stroke-width="1.6">
+      <rect x="219" y="80" width="137" height="44" rx="5"/>
+      <rect x="219" y="148" width="137" height="44" rx="5"/>
+      <rect x="219" y="216" width="137" height="44" rx="5"/>
+    </g>
+    <g fill="var(--hot)">
+      <circle cx="219" cy="102" r="4"/><circle cx="219" cy="170" r="4"/><circle cx="219" cy="238" r="4"/>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <text x="75" y="244">Entra ID</text>
+    <text x="287" y="108">Salesforce</text>
+    <text x="287" y="176">Five9</text>
+    <text x="287" y="244">NinjaOne</text>
+  </g>
+</svg>
+</div></section>
+<section><h2>What changed for users</h2>
+<p class="outcome">People can now sign in to all three apps with the same work account.</p></section>
+<section><h2>Personal project</h2>
+<p>I used Terraform to define an Azure Static Web App and its custom domain. My GitHub Actions workflow previews each pull request and deploys on merge.</p></section>
+<a class="next-case" href="/work/powerstore-migration/"><span class="kicker">Next case study</span><strong>45 TB moved with services online</strong></a>
+</main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2><p>I’m based in Chicago and open to infrastructure, systems administration and Azure roles.</p><div class="actions"><a href="mailto:Lnxsam.patel106@gmail.com">Lnxsam.patel106@gmail.com</a><a href="tel:+18033865624">803-386-5624</a><a href="https://www.linkedin.com/in/samarth-patel106" target="_blank" rel="noopener">LinkedIn ↗</a><a href="/Samarth_Patel_Resume.pdf">View résumé</a></div></div></footer>
+</body></html>

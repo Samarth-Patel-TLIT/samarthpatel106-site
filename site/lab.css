@@ -1,10 +1,10 @@
 #lab-content {
-  --lab-ink: #101c37;
-  --lab-blue: #1859eb;
-  --lab-muted: #405573;
-  --lab-line: #c6d4e9;
-  --lab-ok: #00654f;
-  --lab-alert: #894000;
+  --lab-ink: var(--ink);
+  --lab-blue: var(--blue);
+  --lab-muted: var(--gray);
+  --lab-line: var(--line);
+  --lab-ok: var(--green);
+  --lab-alert: var(--tone-20);
   --lab-mono: Consolas, "Liberation Mono", monospace;
   box-sizing: border-box;
   container-type: inline-size;
@@ -13,7 +13,7 @@
   max-width: 740px;
   margin-inline: auto;
   color: var(--lab-ink);
-  background: white;
+  background: var(--white);
   font: 500 1rem/1.5 Manrope, Arial, sans-serif;
   text-align: left;
   overflow-wrap: anywhere;
@@ -26,8 +26,8 @@
   gap: 4px;
   color: var(--lab-blue);
   font: 700 .8rem/1.5 var(--lab-mono);
-  text-transform: uppercase;
-  letter-spacing: .045em;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 #lab-content p {
@@ -40,7 +40,7 @@
   margin: 16px 0;
   border: 1px solid var(--lab-line);
   border-radius: 14px;
-  background: #f6f9ff;
+  background: var(--paper);
   text-align: center;
   overflow: hidden;
 }
@@ -49,7 +49,7 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   padding-top: 14px;
-  background: radial-gradient(#dce5f5 .8px, transparent 1px) center / 12px 12px;
+  background: radial-gradient(var(--line) .8px, transparent 1px) center / 12px 12px;
 }
 
 #lab-content .lab-host {
@@ -96,8 +96,8 @@
   flex-wrap: wrap;
   gap: 4px 8px;
   padding: 10px 4px;
-  background: #e4edff;
-  border-block: 1px solid #b2c8f5;
+  background: var(--soft);
+  border-block: 1px solid var(--line);
   font-size: .875rem;
   font-weight: 750;
 }
@@ -111,14 +111,14 @@
   padding: 10px;
   font-size: .875rem;
   font-weight: 700;
-  background: white;
+  background: var(--white);
   color: var(--lab-ok);
   text-wrap: balance;
 }
 
 #lab-content .lab-map .lab-warning {
   color: var(--lab-alert);
-  background: #fff8ed;
+  background: var(--pale);
 }
 
 #lab-content .lab-review h3 {
@@ -153,8 +153,8 @@
   font-size: .94rem;
   line-height: 1.35;
   color: var(--lab-ink);
-  background: white;
-  border: 1px solid #7d90ae;
+  background: var(--white);
+  border: 1px solid var(--subline);
   border-radius: 9px;
   cursor: pointer;
 }
@@ -166,7 +166,7 @@
 
 #lab-content button[data-lab="verify"] {
   flex-basis: 200px;
-  color: white;
+  color: var(--white);
   background: var(--lab-blue);
   border-color: var(--lab-blue);
 }
@@ -180,12 +180,12 @@
 }
 
 #lab-content button:hover {
-  background: #eef4ff;
+  background: var(--soft);
   border-color: var(--lab-blue);
 }
 
 #lab-content button[data-lab="verify"]:hover {
-  background: #103fae;
+  background: var(--ink);
 }
 
 #lab-content :focus-visible {

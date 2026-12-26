@@ -9,11 +9,18 @@
 <meta property="og:url" content="https://www.samarthpatel106.com/">
 <meta property="og:type" content="website">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="preload" href="vendor/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="edition.css">
+<link rel="stylesheet" href="stack.css">
+<link rel="stylesheet" href="graphite.css">
+<meta name="theme-color" content="#101216">
+<script src="vendor/hairline.js" defer></script>
+<script src="illustration.js" defer></script>
+<script src="stack.js" defer></script>
 <script src="lab.js" defer></script>
-<script src="match.js" defer></script><script src="app.js" defer></script></head>
+<script src="nav.js" defer></script><script src="match.js" defer></script><script src="app.js" defer></script></head>
 <body id="home">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
@@ -27,123 +34,137 @@
 <symbol id="pulse" viewBox="0 0 24 24"><path d="M2 13h5L11 3l4 18 3-8h4"/></symbol>
 <symbol id="layers" viewBox="0 0 24 24"><path d="M1 7 12 1l11 6-11 6zM2 12l10 5.5L22 12M2 17l10 5.5L22 17"/></symbol>
 <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+<symbol id="watch" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
+<symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-.7-10A7 7 0 0 1 19 10a4.5 4.5 0 0 1-.5 9Z"/></symbol>
 </defs></svg>
+<a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
-<a class="brand" href="#home"><svg width="34" height="34" viewBox="0 0 32 32" fill="#2059f3" aria-hidden="true"><path d="M1 9 16 1l15 8-15 8zM1 16l4-2.2 11 6 11-6 4 2.2-15 8zM1 23l4-2.2 11 6 11-6 4 2.2-15 8z"/></svg>Samarth Patel</a>
+<a class="brand" href="#home"><img src="mark.svg" width="32" height="32" alt=""><span>Samarth Patel</span></a>
 <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="ico" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button>
-<nav id="nav"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#projects">Projects</a><button data-open="match">Match a role</button></nav>
-<a class="small contact" href="#contact">Contact me <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+<nav id="nav"><a href="#work">Work</a><a href="#approach">How I think</a><a href="#experience">Experience</a><a href="#projects">Projects</a><button data-open="match">Match a role</button></nav>
+<a class="small contact" href="#resume">Résumé <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
 </div></header>
-<main>
-<div class="wrap hero">
-<div class="intro">
-<div class="person"><img src="samarth.jpg" width="66" height="66" alt="Samarth Patel"><div><b>Hi, I’m Samarth.</b><div class="availability"><i></i>Open to work <span>·</span> Chicago, IL</div></div></div>
-<h1>Systems &amp;<br>Infrastructure<br><em>Engineer.</em></h1>
-<p id="lead">I’m a certified Azure Administrator (AZ-104) with eight years in systems administration. I manage Windows and Linux servers, VMware clusters and Azure networks.</p>
-<div class="actions"><a class="btn primary" href="Samarth_Patel_Resume.pdf" aria-haspopup="dialog" id="view-resume"><svg class="ico" aria-hidden="true"><use href="#file"/></svg> View résumé</a><a class="btn" href="mailto:Lnxsam.patel106@gmail.com"><svg class="ico" aria-hidden="true"><use href="#mail"/></svg> Email me</a></div>
+<main id="main">
+<div class="wrap cover">
+<div class="profile">
+<div class="signature">
+ <img src="samarth.jpg" alt="Samarth Patel" width="86" height="86" fetchpriority="high">
+ <div><strong>Systems &amp; Infrastructure Engineer</strong>
+ <div class="location"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Chicago, IL <span></span>Open to work</div></div>
 </div>
-<button class="visual" data-open="rack-dialog" aria-label="Explore my technical skills in a 3D server rack">
-<span class="draft" aria-hidden="true"></span>
-<img class="machine" src="hardware.webp" alt="" width="1254" height="1254" fetchpriority="high">
-<span class="explore"><svg class="ico" aria-hidden="true"><use href="#cube"/></svg> Explore 3D rack <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></button>
+<h1>I keep infrastructure <em>running</em> when everything underneath it changes.</h1>
+<p id="lead">I’m Samarth Patel, an Azure-certified engineer with eight years in systems administration. I’ve migrated 45 TB without downtime and cut manual maintenance time by 40% with Ansible.</p>
+<div class="actions"><a class="btn primary" href="Samarth_Patel_Resume.pdf" aria-haspopup="dialog" id="view-resume"><svg class="ico" aria-hidden="true"><use href="#file"/></svg> View résumé</a><a class="btn secondary" href="mailto:Lnxsam.patel106@gmail.com"><svg class="ico" aria-hidden="true"><use href="#mail"/></svg> Email me</a></div>
 </div>
-<div class="wrap facts" aria-label="Career highlights">
-<div><svg class="ico" aria-hidden="true"><use href="#disk"/></svg><div><strong>45 TB</strong>migrated without downtime</div></div>
-<div><svg class="ico" aria-hidden="true"><use href="#layers"/></svg><div><strong>180+ VMs</strong>on 8 upgraded hosts</div></div>
-<div><svg class="ico" aria-hidden="true"><use href="#pulse"/></svg><div><strong>98%+</strong>patch compliance</div></div>
-<div><svg class="ico" aria-hidden="true"><use href="#award"/></svg><div><strong>AZ-104</strong>Azure Administrator Associate</div></div>
+<figure class="machine-map" aria-label="Explore my project stories by server layer">
+<div class="assembly">
+ <div class="drawing" id="plate" data-hairline="stack" aria-hidden="true"><img width="1254" height="1254" src="hardware.webp" alt="" loading="lazy"></div>
+ <svg class="leaders" viewBox="0 0 500 320" aria-hidden="true" fill="none">
+  <g data-layer="2"><path d="M326 124l58-36h29"/><circle cx="326" cy="124" r="3.2"/></g>
+  <g data-layer="1"><path d="M326 177l54-14h33"/><circle cx="326" cy="177" r="3.2"/></g>
+  <g data-layer="0"><path d="M326 229l54 9h33"/><circle cx="326" cy="229" r="3.2"/></g>
+ </svg>
+ <div class="machine-links">
+  <a href="work/vsphere-upgrade/" data-layer="2" aria-label="Compute, VMware cluster upgrade">Compute <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <a href="work/powerstore-migration/" data-layer="1" aria-label="Storage, 45 TB PowerStore migration">Storage <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <a href="work/azure-identity/" data-layer="0" aria-label="Cloud, Azure and identity">Cloud <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+ </div>
 </div>
+<figcaption><span>Choose a layer to see my work</span><button class="open-rack" data-open="rack-dialog"><svg class="ico" aria-hidden="true"><use href="#cube"/></svg>Explore 3D rack</button></figcaption>
+</figure></div>
+<dl class="wrap proof">
+<div><dt>migrated without downtime</dt><dd>45 TB</dd></div>
+<div><dt>VMs on eight upgraded hosts</dt><dd>180+</dd></div>
+<div><dt>less manual maintenance time</dt><dd>40%</dd></div>
+<div><dt>patch compliance across 250+ systems</dt><dd>98%</dd></div>
+</dl>
 <section class="wrap block" id="work">
-<div class="section-title"><h2>Selected work</h2><button class="link" data-open="match">Compare a job posting <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button></div>
-<div class="stories">
-<button class="story" data-story="storage" data-video="videos/storage.mp4" aria-haspopup="dialog" aria-controls="story"
-        aria-labelledby="storage-play storage-title" aria-describedby="storage-time">
-  <span class="preview">
-    <img src="videos/storage.jpg" width="640" height="360" alt="" loading="lazy">
-    <span class="playbar">
-      <span id="storage-play" class="play">Play video</span>
-      <span id="storage-time">Silent · 24s</span>
-    </span>
-  </span>
-  <span class="kicker">Wolters Kluwer / Storage</span>
-  <strong id="storage-title">45 TB moved with services online</strong>
-  <span>I configured SAN zoning and moved live workloads to Dell PowerStore 500T.</span>
-</button>
-<button class="story" data-story="vmware" data-video="videos/vmware.mp4" aria-haspopup="dialog" aria-controls="story"
-        aria-labelledby="vmware-play vmware-title" aria-describedby="vmware-time">
-  <span class="preview">
-    <img src="videos/vmware.jpg" width="640" height="360" alt="" loading="lazy">
-    <span class="playbar">
-      <span id="vmware-play" class="play">Play video</span>
-      <span id="vmware-time">Silent · 24s</span>
-    </span>
-  </span>
-  <span class="kicker">Wolters Kluwer / VMware</span>
-  <strong id="vmware-title">Eight hosts upgraded to vSphere 8</strong>
-  <span>I used vMotion to keep 180+ VMs running while I upgraded one host at a time.</span>
-</button>
-<button class="story" data-story="linux" data-video="videos/linux.mp4" aria-haspopup="dialog" aria-controls="story"
-        aria-labelledby="linux-play linux-title" aria-describedby="linux-time">
-  <span class="preview">
-    <img src="videos/linux.jpg" width="640" height="360" alt="" loading="lazy">
-    <span class="playbar">
-      <span id="linux-play" class="play">Play video</span>
-      <span id="linux-time">Silent · 24s</span>
-    </span>
-  </span>
-  <span class="kicker">Verizon / Automation</span>
-  <strong id="linux-title">Repeatable Linux builds at Verizon</strong>
-  <span>I used Satellite and Kickstart for builds, then Ansible and Bash for ongoing maintenance.</span>
-</button>
+<div class="section-title"><h2>Selected work</h2><button class="link" data-open="match"><svg class="ico" aria-hidden="true"><use href="#scan"/></svg> Compare a job posting</button></div>
+<div class="work-list">
+<article class="case-row">
+<div class="case-summary"><h3><a href="work/powerstore-migration/">45 TB moved without downtime</a></h3><p>SAN zoning and live migration to Dell PowerStore 500T.</p></div>
+<div class="topic"><svg class="ico" aria-hidden="true"><use href="#disk"/></svg>Storage migration</div>
+<a class="film" href="work/powerstore-migration/#video" aria-label="Watch storage migration walkthrough, 24 seconds"><svg class="ico" aria-hidden="true"><use href="#watch"/></svg> Watch demo</a>
+<span class="jump"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></article>
+<article class="case-row">
+<div class="case-summary"><h3><a href="work/vsphere-upgrade/">180+ VMs online during upgrades</a></h3><p>Rolling ESXi upgrades with vMotion.</p></div>
+<div class="topic"><svg class="ico" aria-hidden="true"><use href="#layers"/></svg>Virtualization</div>
+<a class="film" href="work/vsphere-upgrade/#video" aria-label="Watch virtualization walkthrough, 24 seconds"><svg class="ico" aria-hidden="true"><use href="#watch"/></svg> Watch demo</a>
+<span class="jump"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></article>
+<article class="case-row">
+<div class="case-summary"><h3><a href="work/linux-automation/">Automated RHEL builds</a></h3><p>Kickstart installs, Ansible patching and Bash health checks.</p></div>
+<div class="topic"><svg class="ico" aria-hidden="true"><use href="#terminal"/></svg>Linux automation</div>
+<a class="film" href="work/linux-automation/#video" aria-label="Watch linux automation walkthrough, 24 seconds"><svg class="ico" aria-hidden="true"><use href="#watch"/></svg> Watch demo</a>
+<span class="jump"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></article>
+<article class="case-row">
+<div class="case-summary"><h3><a href="work/azure-identity/">One sign-in for three applications</a></h3><p>Azure provisioning and Microsoft Entra ID for Salesforce, Five9 and NinjaOne.</p></div>
+<div class="topic"><svg class="ico" aria-hidden="true"><use href="#cloud"/></svg>Cloud and identity</div>
+<a class="film" href="work/azure-identity/#diagram"><svg class="ico" aria-hidden="true"><use href="#layers"/></svg> Diagram</a>
+<span class="jump"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></article>
 </div>
-<div class="challenge">
-  <svg class="topology" viewBox="0 0 260 116" fill="none" aria-hidden="true">
-    <g stroke="#7f9ee4" stroke-width="2"><path d="M66 28h36q8 0 8 8v13q0 8 8 8h72M66 89h36q8 0 8-8V65q0-8 8-8"/></g>
-    <path stroke="#db8a23" stroke-width="2" stroke-dasharray="5 4" d="M66 17h55q10 0 10 10v5q0 9 9 9h50"/>
-    <g fill="#fff" stroke="#2758dd" stroke-width="2"><rect x="5" y="5" width="65" height="40" rx="7"/><rect x="5" y="69" width="65" height="40" rx="7"/></g>
-    <path stroke="#92aae0" stroke-width="3" stroke-linecap="round" d="M18 18h24M18 30h24M18 82h24M18 94h24"/>
-    <g fill="#059664"><circle cx="56" cy="30" r="3"/><circle cx="56" cy="82" r="3"/><circle cx="56" cy="94" r="3"/></g>
-    <g fill="#2059ed"><path d="M184 34v44c0 16 68 16 68 0V34"/><ellipse cx="218" cy="34" rx="34" ry="12"/></g>
-    <path stroke="#c5deff" stroke-width="2" d="M184 35c0 16 68 16 68 0M184 56c0 16 68 16 68 0"/>
-    <circle cx="56" cy="18" r="3" fill="#df8c19"/><circle cx="132" cy="26" r="13" fill="#ffd380" stroke="#d88009"/>
-    <path stroke="#713c00" stroke-width="3" stroke-linecap="round" d="M132 20v7m0 5v.2"/>
-  </svg>
-  <div><small>Interactive simulation · 1 min</small><h3>Would you upgrade the next host?</h3><p>A storage path drops mid-upgrade. Review the evidence and make the call in a fictional VMware cluster.</p></div>
-  <button class="btn primary" data-open="lab">Try the simulation <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
-</div></section>
-<section class="wrap block split" id="experience"><div><h2>Experience</h2>
-<div class="cert"><svg class="ico" aria-hidden="true"><use href="#award"/></svg><span>Microsoft Certified<br>Azure Administrator Associate<br><small>AZ-104</small></span></div><a class="link" href="Samarth_Patel_Resume.pdf" download>Download résumé (PDF) <svg class="ico" aria-hidden="true"><use href="#file"/></svg></a><a class="link" href="Samarth_Patel_Resume.docx" download>Download résumé (Word) <svg class="ico" aria-hidden="true"><use href="#file"/></svg></a></div><div class="timeline">
-<article><small>Jul 2023 – Present</small><h3>Wolters Kluwer</h3><b>Systems Engineer</b>
-<p><strong>Infrastructure engineering.</strong> I upgraded an eight-host VMware cluster supporting 180+ VMs and migrated 45 TB to Dell PowerStore without downtime. I manage Veeam and tape backups.</p>
-<p><strong>Azure and identity.</strong> I provision Azure VMs, virtual networks and storage. I connected Salesforce, Five9 and NinjaOne to Microsoft Entra ID for single sign-on.</p>
-<p><strong>Systems administration.</strong> I maintained at least 98% patch compliance across 250+ endpoints and Windows servers. I use PowerShell for Windows administration and manage Active Directory accounts and groups.</p>
-<p>I led the upgrade of 65+ servers from RHEL 7 to 8. Automating patching, package installation and service checks with Ansible cut manual maintenance time by 40%.</p></article>
-<article><small>Jan 2021 – Jul 2023</small><h3>Verizon</h3><b>Systems Engineer</b><p>I supported a fleet of 15,000+ Unix and Linux servers, automated health checks and resolved escalations involving storage, memory and networking.</p></article>
-<article><small>Nov 2018 – Dec 2020</small><h3>OCLC</h3><b>Systems Administrator</b><p>I managed Windows, Linux and Solaris systems, configured RAID and deployed operating systems over PXE. I also managed backups with N-able Cove Data Protection.</p></article>
-</div></section>
+</section>
+<section class="wrap block decisions" id="approach">
+ <div class="think-head"><h2>How I think</h2></div>
+ <div class="questions">
+ <details open name="decision">
+  <summary>Production is down. What comes first?</summary>
+  <p>I’d confirm who’s affected, compare the first alert with recent changes and give the team an update time.</p>
+  <p>After recovery, I’d ask a user to repeat the task that failed.</p>
+ </details>
+ <details name="decision"><summary>When would I roll back an upgrade?</summary>
+  <p>One lost storage path would pause the rollout. If I couldn’t restore both paths by the rollback deadline, I’d revert and test again.</p>
+  <button class="link" data-open="lab">Try the simulation <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+ </details>
+ <details name="decision"><summary>What would I automate first?</summary>
+  <p>Post-patch checks. I’d have Ansible test services and application responses on a few servers. One failure would stop the next batch.</p>
+  <a class="link" href="work/linux-automation/">Read about my Linux work <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+ </details>
+ </div>
+ <aside class="scenario">
+ <div><h3>Would you upgrade the next host?</h3><p>A storage path fails in this one-minute VMware simulation.</p></div>
+ <button class="btn primary" data-open="lab">Try the simulation <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button></aside>
+</section>
+<section class="wrap block split" id="experience"><div class="rail"><h2>Experience</h2>
+<div class="cert"><svg class="ico" aria-hidden="true"><use href="#award"/></svg><span>Microsoft Certified<br>Azure Administrator Associate<br><small>AZ-104</small></span></div><a class="link" href="Samarth_Patel_Resume.pdf" download>Download PDF <svg class="ico" aria-hidden="true"><use href="#file"/></svg></a><a class="link" href="Samarth_Patel_Resume.docx" download>Download Word <svg class="ico" aria-hidden="true"><use href="#file"/></svg></a></div><ol class="timeline">
+<li class="job"><span class="job-dates">Jul 2023 to Present</span>
+<h3>Wolters Kluwer</h3><span class="job-role">Systems Engineer</span>
+<p class="job-result">Ansible cut manual maintenance time by 40%</p>
+<p class="job-note">Upgraded 65+ servers from RHEL 7 to 8.</p></li>
+<li class="job"><span class="job-dates">Jan 2021 to Jul 2023</span>
+<h3>Verizon</h3><span class="job-role">Systems Engineer</span>
+<p class="job-result">Supported 15,000+ Unix/Linux servers</p>
+<p class="job-note">Automated RHEL installs, patches and health checks.</p></li>
+<li class="job"><span class="job-dates">Nov 2018 to Dec 2020</span>
+<h3>OCLC</h3><span class="job-role">Systems Administrator</span>
+<p class="job-result">Managed Windows, Linux and Solaris</p>
+<p class="job-note">Handled PXE deployments and N-able Cove backups.</p></li>
+</ol></section>
 <section class="wrap block split" id="projects"><div><h2>Personal projects</h2><button class="link" data-open="rack-dialog">Explore my toolkit <svg class="ico" aria-hidden="true"><use href="#cube"/></svg></button></div>
 <div class="list">
-<details open><summary>Azure deployment pipeline</summary><p>I used Terraform to define an Azure Static Web App and its custom domain. GitHub Actions creates a preview for each pull request and deploys the site on merge.</p></details>
-<details><summary>Self-hosted automation server</summary><p>I run Docker services on Ubuntu behind Caddy with automatic TLS. My n8n workflows connect APIs and AI models.</p></details>
-<details><summary>Python alerting service</summary><p>A Python service under systemd monitors market data, checks a chart through the Anthropic API and sends Telegram alerts.</p></details>
+<details><summary>Azure deployment pipeline</summary><p>Terraform defines this Azure site. GitHub Actions previews each pull request and deploys on merge.</p></details>
+<details><summary>Self-hosted automation server</summary><p>I run Docker and n8n on Ubuntu behind Caddy with automatic TLS.</p></details>
+<details><summary>Python alerting service</summary><p>My Python service monitors markets, checks charts with the Anthropic API and sends Telegram alerts.</p></details>
 
 </div></section>
 </main>
-<footer id="contact"><div class="wrap"><h2>Let’s talk.</h2><p>Chicago, IL · Open to infrastructure, systems administration and Azure roles.</p><div class="actions"><a href="mailto:Lnxsam.patel106@gmail.com"><svg class="ico" aria-hidden="true"><use href="#mail"/></svg> Lnxsam.patel106@gmail.com</a><button id="copy-email" aria-label="Copy email address" title="Copy email address"><svg class="ico" aria-hidden="true"><use href="#copy"/></svg></button><span role="status" id="copied"></span><a href="tel:+18033865624">803-386-5624</a><a href="https://www.linkedin.com/in/samarth-patel106" target="_blank" rel="noopener">LinkedIn <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></div></footer>
+<footer id="contact"><div class="wrap closing"><img src="samarth.jpg" alt="Samarth Patel" width="720" height="720" loading="lazy"><div><h2>What I’m looking for</h2><p>I’m looking for a hands-on role in infrastructure engineering, systems administration or Azure. I’d like to join a team where I can own upgrades, troubleshoot production issues and automate the work we keep doing by hand.</p><div class="actions"><a href="mailto:Lnxsam.patel106@gmail.com"><svg class="ico" aria-hidden="true"><use href="#mail"/></svg> Lnxsam.patel106@gmail.com</a><button id="copy-email" aria-label="Copy email address" title="Copy email address"><svg class="ico" aria-hidden="true"><use href="#copy"/></svg></button><span role="status" id="copied"></span><a href="tel:+18033865624">803-386-5624</a><a href="https://www.linkedin.com/in/samarth-patel106" target="_blank" rel="noopener">LinkedIn <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></div></div></footer>
 <dialog id="resume" aria-labelledby="resume-heading">
 <div class="resume-bar"><button class="close" aria-label="Close résumé">×</button>
 <a class="btn primary" href="Samarth_Patel_Resume.pdf" download>Download PDF</a>
 <a class="btn" href="Samarth_Patel_Resume.docx" download>Word</a></div>
 <h2 id="resume-heading">Samarth Patel</h2>
-<b>Systems &amp; Infrastructure Engineer | Microsoft Azure</b><p>Chicago, IL · <a href="tel:+18033865624">803-386-5624</a> · <a href="mailto:Lnxsam.patel106@gmail.com">Lnxsam.patel106@gmail.com</a></p>
+<b>Systems &amp; Infrastructure Engineer | Microsoft Azure</b><p>Chicago, IL<span class="separator" aria-hidden="true"> / </span><a href="tel:+18033865624">803-386-5624</a><span class="separator" aria-hidden="true"> / </span><a href="mailto:Lnxsam.patel106@gmail.com">Lnxsam.patel106@gmail.com</a></p>
 <a class="link" href="https://www.linkedin.com/in/samarth-patel106" target="_blank" rel="noopener">LinkedIn ↗</a>
 <h3>Professional summary</h3><p>Systems engineer with 8 years in Windows and Linux administration, VMware and storage. Moved 45 TB of production data without interrupting service and cut manual maintenance time by 40% with Ansible. Microsoft Certified Azure Administrator Associate (AZ-104).</p>
 <h3>Technical skills</h3>
-<p><b>Cloud and identity</b> · Microsoft Azure, Microsoft Entra ID (Azure AD), Active Directory, Microsoft 365</p>
-<p><b>Systems</b> · Windows Server, Red Hat Enterprise Linux (RHEL), Group Policy, DNS, DHCP, VPN</p>
-<p><b>Virtualization and storage</b> · VMware vSphere, ESXi, vCenter, vMotion, HA, DRS, SAN, NAS, Veeam</p>
-<p><b>Endpoint management</b> · Microsoft Intune, NinjaOne, SCCM, WSUS, PDQ Deploy</p>
-<p><b>Automation and support</b> · Ansible, PowerShell, Bash, Zabbix, Site24x7, ServiceNow, Jira</p>
+<p><b>Cloud and identity</b><span class="separator" aria-hidden="true"> / </span>Microsoft Azure, Microsoft Entra ID (Azure AD), Active Directory, Microsoft 365</p>
+<p><b>Systems</b><span class="separator" aria-hidden="true"> / </span>Windows Server, Red Hat Enterprise Linux (RHEL), Group Policy, DNS, DHCP, VPN</p>
+<p><b>Virtualization and storage</b><span class="separator" aria-hidden="true"> / </span>VMware vSphere, ESXi, vCenter, vMotion, HA, DRS, SAN, NAS, Veeam</p>
+<p><b>Endpoint management</b><span class="separator" aria-hidden="true"> / </span>Microsoft Intune, NinjaOne, SCCM, WSUS, PDQ Deploy</p>
+<p><b>Automation and support</b><span class="separator" aria-hidden="true"> / </span>Ansible, PowerShell, Bash, Zabbix, Site24x7, ServiceNow, Jira</p>
 <h3>Professional experience</h3>
 <h4>Systems Engineer  |  Wolters Kluwer, Chicago, IL</h4><small>Jul 2023 - Present</small>
 <ul><li>Migrated 45 TB of production data to Dell PowerStore 500T without downtime. Scheduled the move with application owners, configured SAN zoning and created the VMware datastores.</li>
@@ -171,36 +192,15 @@
 <h4>Azure deployment with Terraform and GitHub Actions</h4><p>Defined an Azure Static Web App and custom domain in Terraform. Built a CI/CD pipeline in GitHub Actions that validates changes, creates a preview for each pull request and deploys on merge.</p>
 <h4>Linux automation server</h4><p>Run Docker services on Ubuntu behind a Caddy reverse proxy with automatic TLS. Built n8n workflows that connect external APIs to AI models.</p>
 <h4>Python alerting service</h4><p>Wrote a Python service that processes market data, sends charts to the Anthropic API for analysis and delivers alerts through Telegram. The service runs under systemd on Linux.</p>
-<h3>Certifications</h3><p>Microsoft Certified: Azure Administrator Associate (AZ-104) · Active (earned Oct 2024)</p>
-<p>Microsoft Certified: Azure AI Fundamentals (AI-900) · Oct 2025</p>
-<p>Microsoft Certified: Azure Fundamentals (AZ-900) · Oct 2023</p>
+<h3>Certifications</h3><p>Microsoft Certified: Azure Administrator Associate (AZ-104)<span class="separator" aria-hidden="true"> / </span>Active (earned Oct 2024)</p>
+<p>Microsoft Certified: Azure AI Fundamentals (AI-900)<span class="separator" aria-hidden="true"> / </span>Oct 2025</p>
+<p>Microsoft Certified: Azure Fundamentals (AZ-900)<span class="separator" aria-hidden="true"> / </span>Oct 2023</p>
 </dialog>
 <dialog id="lab" aria-labelledby="lab-heading"><button class="close" aria-label="Close">×</button><h2 id="lab-heading">Would you upgrade the next host?</h2><div id="lab-content"></div></dialog>
-<dialog id="story" aria-labelledby="case-title">
-  <button class="close" aria-label="Close">×</button>
-  <div id="story-content">
-    <small id="case-kicker"></small>
-    <h2 id="case-title" tabindex="-1"></h2>
-    <video id="case-video" controls playsinline muted preload="none" aria-labelledby="case-title"></video>
-    <div class="video-info">
-      <span id="video-status" role="status">Illustration · Silent · 24s</span>
-      <a id="video-link" target="_blank" rel="noopener">Open MP4 ↗</a>
-    </div>
-    <details id="case-diagram">
-      <summary>View simplified diagram</summary>
-      <div id="case-figure" tabindex="0" role="region" aria-label="Simplified diagram, scroll horizontally to explore"></div>
-    </details>
-    <div id="case-copy"></div>
-  </div>
-  <button id="next" class="link">Next case study →</button>
-</dialog>
 <dialog id="match" aria-labelledby="match-title"><button class="close" aria-label="Close">×</button><h2 id="match-title">Match a role</h2><p>Paste a job description to see where I’ve used the tools it mentions. The text stays in your browser. This checks keywords only, so ask me about proficiency and years of experience.</p>
 <form><label for="jd">Job description</label><textarea placeholder="Paste a posting or list the skills you’re hiring for…" id="jd" rows="5" maxlength="15000" required></textarea><div class="actions"><button class="btn primary">Show evidence</button><button type="button" id="sample" class="link">Try a sample</button><button type="reset">Clear</button></div></form>
 <div id="results" aria-live="polite"></div></dialog>
 <dialog id="rack-dialog" aria-labelledby="rack-title"><button class="close" aria-label="Close">×</button><h2 id="rack-title">Inside the rack</h2>
 <div class="rack-layout"><div id="stage"><canvas id="rack" aria-hidden="true"></canvas><div id="hint">Loading 3D rack…</div></div>
 <div><div aria-live="polite"><small id="d-tag"></small><h3 id="d-name"></h3><p id="d-text"></p></div><div id="units"></div></div></div></dialog>
-<template id="figure-powerstore"><svg viewBox="0 0 480 240" role="img" aria-label="Diagram: ESXi hosts connect through two zoned SAN fabrics to the previous array and the new Dell PowerStore 500T. Workloads move live from the old array to PowerStore while production I/O stays steady."><text class="f-t" x="14" y="16">COMPUTE</text><text class="f-t" x="176" y="16">ZONED SAN</text><text class="f-t" x="352" y="16">STORAGE</text><rect class="f-box" x="14" y="30" width="96" height="32" rx="5"/><text class="f-tb" x="62" y="50" text-anchor="middle">ESXi host</text><path class="f-line" d="M110 46L176 55M110 46L176 125"/><rect class="f-box" x="14" y="76" width="96" height="32" rx="5"/><text class="f-tb" x="62" y="96" text-anchor="middle">ESXi host</text><path class="f-line" d="M110 92L176 55M110 92L176 125"/><rect class="f-box" x="14" y="122" width="96" height="32" rx="5"/><text class="f-tb" x="62" y="142" text-anchor="middle">ESXi host</text><path class="f-line" d="M110 138L176 55M110 138L176 125"/><path class="f-line f-dash" d="M286 55L352 40M286 125L352 40"/><path class="f-okline2" d="M286 55L352 150M286 125L352 150"/><rect class="f-tint" x="176" y="40" width="110" height="30" rx="5"/><text class="f-tb" x="231" y="59" text-anchor="middle">Fabric A</text><rect class="f-tint" x="176" y="110" width="110" height="30" rx="5"/><text class="f-tb" x="231" y="129" text-anchor="middle">Fabric B</text><rect class="f-ghost" x="352" y="22" width="114" height="54" rx="6"/><text class="f-t" x="409" y="40" text-anchor="middle">previous array</text><rect class="f-ghost" x="363" y="50" width="12" height="16" rx="2"/><rect class="f-ghost" x="379" y="50" width="12" height="16" rx="2"/><rect class="f-ghost" x="395" y="50" width="12" height="16" rx="2"/><rect class="f-ghost" x="411" y="50" width="12" height="16" rx="2"/><rect class="f-ghost" x="427" y="50" width="12" height="16" rx="2"/><rect class="f-ghost" x="443" y="50" width="12" height="16" rx="2"/><rect class="f-ink" x="352" y="118" width="114" height="78" rx="6"/><text class="f-tinv" x="409" y="138" text-anchor="middle">PowerStore</text><text class="f-tinv" x="409" y="152" text-anchor="middle">500T</text><rect class="f-ok f-led" style="animation-delay:0.00s" x="363" y="164" width="12" height="20" rx="2"/><rect class="f-ok f-led" style="animation-delay:0.18s" x="379" y="164" width="12" height="20" rx="2"/><rect class="f-ok f-led" style="animation-delay:0.36s" x="395" y="164" width="12" height="20" rx="2"/><rect class="f-ok f-led" style="animation-delay:0.54s" x="411" y="164" width="12" height="20" rx="2"/><rect class="f-ok f-led" style="animation-delay:0.72s" x="427" y="164" width="12" height="20" rx="2"/><rect class="f-ok f-led" style="animation-delay:0.90s" x="443" y="164" width="12" height="20" rx="2"/><path class="f-flow" d="M409 78V112"/><path class="f-arrow" d="M404 106l5 7 5-7"/><rect class="f-chip" x="296" y="86" width="104" height="18" rx="9"/><text class="f-tb" x="348" y="99" text-anchor="middle">live migration</text><text class="f-t" x="14" y="226">production I/O</text><path class="f-uptime" d="M118 222H466"/><path class="f-tick" d="M130 217V227"/><path class="f-tick" d="M154 217V227"/><path class="f-tick" d="M178 217V227"/><path class="f-tick" d="M202 217V227"/><path class="f-tick" d="M226 217V227"/><path class="f-tick" d="M250 217V227"/><path class="f-tick" d="M274 217V227"/><path class="f-tick" d="M298 217V227"/><path class="f-tick" d="M322 217V227"/><path class="f-tick" d="M346 217V227"/><path class="f-tick" d="M370 217V227"/><path class="f-tick" d="M394 217V227"/><path class="f-tick" d="M418 217V227"/><path class="f-tick" d="M442 217V227"/><text class="f-okt" x="466" y="210" text-anchor="end">no disruption</text></svg></template>
-<template id="figure-vsphere"><svg viewBox="0 0 480 240" role="img" aria-label="Diagram: vCenter upgraded to 8.x above four ESXi hosts. Two hosts run 8.x, one is in maintenance mode with its VMs moved off by vMotion, and one still runs 7.0.3."><rect class="f-ok" x="160" y="8" width="160" height="38" rx="6"/><text class="f-ton" x="240" y="24" text-anchor="middle">vCenter Server</text><text class="f-ton" x="240" y="39" text-anchor="middle">7.x → 8.x</text><path class="f-line" d="M240 46V62M64 62H412M64 62V76M180 62V76M296 62V76M412 62V76"/><rect class="f-box" x="14" y="76" width="100" height="118" rx="6"/><path class="f-ok" d="M14 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-ton" x="64" y="92" text-anchor="middle">esx01 · 8.x</text><rect class="f-tint" x="26" y="110" width="76" height="14" rx="3"/><text class="f-ts" x="64" y="121" text-anchor="middle">vm</text><rect class="f-tint" x="26" y="130" width="76" height="14" rx="3"/><text class="f-ts" x="64" y="141" text-anchor="middle">vm</text><rect class="f-tint" x="26" y="150" width="76" height="14" rx="3"/><text class="f-ts" x="64" y="161" text-anchor="middle">vm</text><rect class="f-box" x="130" y="76" width="100" height="118" rx="6"/><path class="f-ok" d="M130 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-ton" x="180" y="92" text-anchor="middle">esx02 · 8.x</text><rect class="f-tint" x="142" y="110" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="121" text-anchor="middle">vm</text><rect class="f-tint" x="142" y="130" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="141" text-anchor="middle">vm</text><rect class="f-tint" x="142" y="150" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="161" text-anchor="middle">vm</text><rect class="f-tint" x="142" y="170" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="181" text-anchor="middle">vm</text><rect class="f-box f-hot" x="246" y="76" width="100" height="118" rx="6"/><path class="f-acc" d="M246 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-ton" x="296" y="92" text-anchor="middle">esx03 · MAINT</text><text class="f-t" x="296" y="140" text-anchor="middle">VMs moved</text><text class="f-t" x="296" y="155" text-anchor="middle">off host</text><rect class="f-box" x="362" y="76" width="100" height="118" rx="6"/><path class="f-ink" d="M362 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-tinv" x="412" y="92" text-anchor="middle">esx04 · 7.0.3</text><rect class="f-tint" x="374" y="110" width="76" height="14" rx="3"/><text class="f-ts" x="412" y="121" text-anchor="middle">vm</text><rect class="f-tint" x="374" y="130" width="76" height="14" rx="3"/><text class="f-ts" x="412" y="141" text-anchor="middle">vm</text><rect class="f-tint" x="374" y="150" width="76" height="14" rx="3"/><text class="f-ts" x="412" y="161" text-anchor="middle">vm</text><path class="f-flow" d="M296 198C296 222 180 222 180 202"/><path class="f-arrow" d="M175 207l5-7 5 7"/><text class="f-tb" x="238" y="234" text-anchor="middle">vMotion</text></svg></template>
-<template id="figure-fleet"><svg viewBox="0 0 480 240" role="img" aria-label="Diagram: Red Hat Satellite with Kickstart builds and Ansible plus Bash automation feed a fleet of more than 15,000 Unix and Linux servers, drawn as 100 dots of about 150 servers each."><rect class="f-ink" x="14" y="26" width="152" height="52" rx="6"/><text class="f-tinv" x="90" y="48" text-anchor="middle">Red Hat Satellite</text><text class="f-tinv" x="90" y="64" text-anchor="middle">+ Kickstart builds</text><rect class="f-acc" x="14" y="92" width="152" height="66" rx="6"/><text class="f-ton" x="90" y="113" text-anchor="middle">Ansible + Bash</text><text class="f-ton" x="90" y="129" text-anchor="middle">patch · config</text><text class="f-ton" x="90" y="144" text-anchor="middle">users · health</text><path class="f-line" d="M166 52H184M184 28V202"/><path class="f-flow" d="M166 125H192"/><path class="f-arrow" d="M187 120l7 5-7 5"/><text class="f-t" x="204" y="16">15,000+ UNIX/LINUX SERVERS · 24x7</text><circle class="f-dot" style="animation-delay:0.00s" cx="212" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.14s" cx="238" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.28s" cx="264" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.42s" cx="290" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.56s" cx="316" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.70s" cx="342" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.84s" cx="368" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.98s" cx="394" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:1.12s" cx="420" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:1.26s" cx="446" cy="32" r="6.5"/><circle class="f-dot" style="animation-delay:0.05s" cx="212" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:0.19s" cx="238" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:0.33s" cx="264" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:0.47s" cx="290" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:0.61s" cx="316" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:0.75s" cx="342" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:0.89s" cx="368" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:1.03s" cx="394" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:1.17s" cx="420" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:1.31s" cx="446" cy="51" r="6.5"/><circle class="f-dot" style="animation-delay:0.10s" cx="212" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:0.24s" cx="238" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:0.38s" cx="264" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:0.52s" cx="290" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:0.66s" cx="316" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:0.80s" cx="342" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:0.94s" cx="368" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:1.08s" cx="394" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:1.22s" cx="420" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:1.36s" cx="446" cy="70" r="6.5"/><circle class="f-dot" style="animation-delay:0.15s" cx="212" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:0.29s" cx="238" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:0.43s" cx="264" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:0.57s" cx="290" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:0.71s" cx="316" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:0.85s" cx="342" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:0.99s" cx="368" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:1.13s" cx="394" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:1.27s" cx="420" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:1.41s" cx="446" cy="89" r="6.5"/><circle class="f-dot" style="animation-delay:0.20s" cx="212" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:0.34s" cx="238" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:0.48s" cx="264" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:0.62s" cx="290" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:0.76s" cx="316" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:0.90s" cx="342" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:1.04s" cx="368" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:1.18s" cx="394" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:1.32s" cx="420" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:1.46s" cx="446" cy="108" r="6.5"/><circle class="f-dot" style="animation-delay:0.25s" cx="212" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:0.39s" cx="238" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:0.53s" cx="264" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:0.67s" cx="290" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:0.81s" cx="316" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:0.95s" cx="342" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:1.09s" cx="368" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:1.23s" cx="394" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:1.37s" cx="420" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:1.51s" cx="446" cy="127" r="6.5"/><circle class="f-dot" style="animation-delay:0.30s" cx="212" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:0.44s" cx="238" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:0.58s" cx="264" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:0.72s" cx="290" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:0.86s" cx="316" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:1.00s" cx="342" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:1.14s" cx="368" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:1.28s" cx="394" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:1.42s" cx="420" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:1.56s" cx="446" cy="146" r="6.5"/><circle class="f-dot" style="animation-delay:0.35s" cx="212" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:0.49s" cx="238" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:0.63s" cx="264" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:0.77s" cx="290" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:0.91s" cx="316" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:1.05s" cx="342" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:1.19s" cx="368" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:1.33s" cx="394" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:1.47s" cx="420" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:1.61s" cx="446" cy="165" r="6.5"/><circle class="f-dot" style="animation-delay:0.40s" cx="212" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:0.54s" cx="238" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:0.68s" cx="264" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:0.82s" cx="290" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:0.96s" cx="316" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:1.10s" cx="342" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:1.24s" cx="368" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:1.38s" cx="394" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:1.52s" cx="420" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:1.66s" cx="446" cy="184" r="6.5"/><circle class="f-dot" style="animation-delay:0.45s" cx="212" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:0.59s" cx="238" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:0.73s" cx="264" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:0.87s" cx="290" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:1.01s" cx="316" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:1.15s" cx="342" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:1.29s" cx="368" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:1.43s" cx="394" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:1.57s" cx="420" cy="203" r="6.5"/><circle class="f-dot" style="animation-delay:1.71s" cx="446" cy="203" r="6.5"/><text class="f-t" x="14" y="182">1 dot ≈ 150 servers</text><text class="f-t" x="14" y="198">RHEL · CentOS</text><text class="f-t" x="14" y="214">Solaris · AIX</text></svg></template>
 </body></html>

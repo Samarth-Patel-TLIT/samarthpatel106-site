@@ -29,8 +29,10 @@
     'Provision Azure VMs, configure virtual networks (VNets), attach storage and troubleshoot connectivity.', wk);
   add('Microsoft certification', 'az 104|az104|az 900|az900|ai 900|ai900|azure administrator associate|azure certification|azure certified',
     'Azure Administrator Associate (AZ-104), AZ-900 and AI-900.', 'Microsoft');
-  add('VMware', 'vmware|vsphere|esxi|vcenter|vcsa|virtualization|virtualisation|vmotion|v motion|ha|drs|ha/drs|high availability|distributed resource scheduler',
+  add('VMware', 'vmware|vsphere|esxi|vcenter|vcsa|vmotion|v motion|drs|ha/drs|distributed resource scheduler',
     'Upgraded ESXi and vCenter from 7.x to 8.x on an 8-host cluster running 180+ VMs. Moved workloads with vMotion and validated each host. I manage HA and DRS settings.', wk);
+  add('Virtualization', 'virtualization|virtualisation', 'Managed VMware hosts and virtual machines, including vMotion migrations during an eight-host upgrade.', wk);
+  add('High availability', 'ha|high availability', 'Manage HA and DRS settings in VMware vSphere.', wk);
   add('VM templates and snapshots', 'vm templates|vm snapshots|virtual machine templates|virtual machine snapshots',
     'Built and sized VMware virtual machines and maintained templates and snapshots.', 'Verizon');
   add('Linux / RHEL', 'linux|rhel|red hat|red hat linux|red hat enterprise linux|centos|cent os',
