@@ -74,4 +74,7 @@ check(' '.repeat(14995) + 'Azure', ['Azure']);
 check('x'.repeat(14994) + ' Azure', ['Azure']);
 assert.deepEqual(Object.keys(context), ['window']);
 assert.deepEqual(Object.keys(context.window), ['matchRole']);
+check('High availability', ['High availability']);
+check('Virtualization', ['Virtualization']);
+check('VMware virtualization with HA', ['VMware','Virtualization','High availability']);
 console.log(checks, 'role matcher checks passed');

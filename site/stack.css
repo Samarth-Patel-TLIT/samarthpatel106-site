@@ -1,0 +1,38 @@
+[data-hairline="stack"] {
+  --hairline-plate: var(--paper);
+  --hairline-hi: var(--hot);
+  --hairline-edge: var(--frame);
+  --hairline-mid: var(--tone-21);
+  --hairline-lo: var(--tone-22);
+  --hairline-stroke: .83;
+}
+[data-hairline="stack"] svg {
+  & .sil { stroke-width: 1.12 }
+  & .lo { stroke-width: .67 }
+  & .lid { fill: var(--tone-23) }
+  & .seam { fill: var(--tone-24) }
+  & .rib, & .bolt, & .recess { fill: var(--tone-25) }
+  & .side { fill: var(--tone-26) }
+  & .track, & .gripbar { fill: var(--tone-27) }
+  & .rail, & .control, & .tray { fill: var(--tone-28) }
+  & .face, & .mesh { fill: var(--tone-29) }
+  & .aperture, & .socket, & .vent { fill: var(--frame) }
+  & .fin { fill: var(--tone-30); stroke-width: .55 }
+  & .slot, & .grip, & .contacts, & .vent, & .perforation { stroke-width: .6 }
+  & .ear, & .lever, & .catch { fill: var(--hot) }
+  & .ear.hi { stroke: var(--frame) }
+  & .selected .control { fill: var(--hot) }
+  & .selected .control ~ .lamp { fill: var(--paper) }
+  & .floor { fill: var(--tone-31); opacity: .021 }
+  & .shade { fill: var(--tone-32); opacity: .048 }
+  & .stamp { fill: var(--tone-33) }
+  & .rail { stroke-width: .8 }
+  & .lock { fill: var(--tone-34) }
+  & .selected .lock { fill: var(--hot) }
+  & .rail, & .control, & .lock { transition: fill 220ms ease-out }
+  & .selected .rail { fill: var(--hot) }
+  & .selected .rail + path { stroke: var(--tone-35) }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-hairline="stack"] svg path { transition: none !important }
+}

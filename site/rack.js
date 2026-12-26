@@ -67,7 +67,7 @@
     return;
   }
   renderer.outputEncoding = T.sRGBEncoding;
-  canvas.style.background = 'radial-gradient(ellipse at 55% 37%, #264779, #101f3a 65%, #060f21)';
+  canvas.style.background = 'radial-gradient(ellipse at 55% 37%, #475157, #23292c 65%, #131719)';
   hint.textContent = 'Drag to rotate · Select a server';
   const scene = new T.Scene(), rack = new T.Group();
   const camera = new T.PerspectiveCamera(30, 1, 0.1, 60);
@@ -78,7 +78,7 @@
     scene.add(source);
   }
   light(0xf3f8ff, 1.15, 4, 7, 5);
-  light(0x568dff, 1.35, -4, 2, -2);
+  light(0xffa987, 1.35, -4, 2, -2);
 
   // Bake the grille, fasteners, drive trays and status lights once. Selection
   // moves a single illuminated bezel, so labels never need repainting.
@@ -116,7 +116,7 @@
     }
   }
   function face(g, tag, i) {
-    metal(g, 1024, 128, ['#526786', '#263854', '#101c33', '#223554']);
+    metal(g, 1024, 128, ['#627073', '#384245', '#22282c', '#323b3f']);
     g.fillStyle = '#869bb8';
     g.fillRect(0, 0, 1024, 3);
     g.fillStyle = '#040c1c';
@@ -130,11 +130,11 @@
         g.fillRect(x - 2, y - 7, 4, 14);
       }
     }
-    g.fillStyle = '#07142b';
+    g.fillStyle = '#12191b';
     g.fillRect(51, 13, 590, 100);
-    g.fillStyle = '#174fc5';
+    g.fillStyle = '#b33816';
     g.fillRect(54, 16, 100, 94);
-    g.fillStyle = '#f2f7ff';
+    g.fillStyle = '#fffaf4';
     g.font = 'bold 56px Consolas, monospace';
     g.fillText(String(42 - 2 * i), 70, 82);
     g.font = 'bold 76px Arial, sans-serif';
@@ -150,7 +150,7 @@
       g.fillRect(x + 7, 22, 34, 78);
       g.fillStyle = '#6380a7';
       g.fillRect(x + 11, 74, 26, 16);
-      const color = j === 0 ? '#479cff' : (i + j) % 4 ? '#57f2cb' : '#364c67';
+      const color = j === 0 ? '#ff7748' : (i + j) % 4 ? '#57f2cb' : '#364c67';
       g.shadowColor = color;
       g.shadowBlur = 12;
       g.fillStyle = color;
@@ -170,9 +170,9 @@
   }
   // r128 treats material colors as linear, unlike the sRGB canvas artwork.
   const srgb = hex => new T.Color(hex).convertSRGBToLinear();
-  const steel = new T.MeshPhongMaterial({color: srgb(0x425980), specular: srgb(0x829ac8), shininess: 22});
+  const steel = new T.MeshPhongMaterial({color: srgb(0x565f60), specular: srgb(0xb1b9b8), shininess: 22});
   const inset = new T.MeshPhongMaterial({color: srgb(0x101d34)});
-  const blue = new T.MeshBasicMaterial({color: srgb(0x347aff)});
+  const blue = new T.MeshBasicMaterial({color: srgb(0xff5825)});
   for (const sign of [-1, 1]) {
     const x = sign * (width / 2 + 0.088);
     box(0.14, height, depth, inset, x, 0, 0);

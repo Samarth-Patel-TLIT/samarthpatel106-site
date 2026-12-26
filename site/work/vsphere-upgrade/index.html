@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eight hosts upgraded to vSphere 8 | Samarth Patel</title>
+<meta name="description" content="I upgraded a production VMware cluster one host at a time, using vMotion to keep its virtual machines running.">
+<meta property="og:title" content="Eight hosts upgraded to vSphere 8 | Samarth Patel">
+<meta property="og:description" content="I upgraded a production VMware cluster one host at a time, using vMotion to keep its virtual machines running.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.samarthpatel106.com/work/vsphere-upgrade/">
+<link rel="canonical" href="https://www.samarthpatel106.com/work/vsphere-upgrade/">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/vendor/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/edition.css">
+<link rel="stylesheet" href="/graphite.css">
+<link rel="stylesheet" href="/cases.css">
+<script src="/nav.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/mark.svg" width="32" height="32" alt=""><span>Samarth Patel</span></a>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="ico" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button>
+<nav id="nav"><a href="/#work" aria-current="true">Work</a><a href="/#approach">How I think</a><a href="/#experience">Experience</a><a href="/#projects">Projects</a><a href="/#match">Match a role</a></nav>
+<a class="small contact" href="/#resume">Résumé</a>
+</div></header>
+<main id="main" class="wrap case">
+<div class="case-links">
+<a class="link" href="/#work">← Selected work</a>
+<a class="film" href="#video" aria-label="Watch demo, 24 seconds"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg>Watch demo <span>24s</span></a>
+</div>
+<div class="case-head"><span class="kicker">Wolters Kluwer / VMware</span>
+<h1>Eight hosts upgraded to vSphere 8</h1>
+<p>I upgraded a production VMware cluster one host at a time, using vMotion to keep its virtual machines running.</p></div>
+<dl class="case-facts"><div><dt>Hosts</dt><dd>8</dd></div><div><dt>Virtual machines</dt><dd>180+</dd></div><div><dt>Tools</dt><dd>ESXi, vCenter, vMotion</dd></div></dl>
+<section><h2>The constraint</h2><p>The eight-host cluster ran 180+ virtual machines. They needed to stay online during the move from ESXi 7.0.3 to 8.x.</p></section>
+<section><h2>What I did</h2><ol class="steps">
+<li>Ran pre-checks before changing anything.</li>
+<li>Used vMotion to move workloads off one host at a time.</li>
+<li>Placed that host in maintenance mode and upgraded ESXi.</li>
+<li>Validated each host before moving on to the next.</li>
+</ol></section>
+<section><h2>Result</h2><p class="outcome">I upgraded the production ESXi cluster and vCenter Server to 8.x.</p></section>
+<section class="wide" id="diagram"><h2>Moving VMs with vMotion</h2>
+<div class="figure" tabindex="0" role="region" aria-label="Diagram, scroll horizontally on small screens"><svg viewBox="0 0 480 240" role="img" aria-label="Diagram: vCenter upgraded to 8.x above four ESXi hosts. Two hosts run 8.x, one is in maintenance mode with its VMs moved off by vMotion, and one still runs 7.0.3."><rect class="f-ok" x="160" y="8" width="160" height="38" rx="6"/><text class="f-ton" x="240" y="24" text-anchor="middle">vCenter Server</text><text class="f-ton" x="240" y="39" text-anchor="middle">7.x → 8.x</text><path class="f-line" d="M240 46V62M64 62H412M64 62V76M180 62V76M296 62V76M412 62V76"/><rect class="f-box" x="14" y="76" width="100" height="118" rx="6"/><path class="f-ok" d="M14 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-ton" x="64" y="92" text-anchor="middle">esx01 · 8.x</text><rect class="f-tint" x="26" y="110" width="76" height="14" rx="3"/><text class="f-ts" x="64" y="121" text-anchor="middle">VM</text><rect class="f-tint" x="26" y="130" width="76" height="14" rx="3"/><text class="f-ts" x="64" y="141" text-anchor="middle">VM</text><rect class="f-tint" x="26" y="150" width="76" height="14" rx="3"/><text class="f-ts" x="64" y="161" text-anchor="middle">VM</text><rect class="f-box" x="130" y="76" width="100" height="118" rx="6"/><path class="f-ok" d="M130 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-ton" x="180" y="92" text-anchor="middle">esx02 · 8.x</text><rect class="f-tint" x="142" y="110" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="121" text-anchor="middle">VM</text><rect class="f-tint" x="142" y="130" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="141" text-anchor="middle">VM</text><rect class="f-tint" x="142" y="150" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="161" text-anchor="middle">VM</text><rect class="f-tint" x="142" y="170" width="76" height="14" rx="3"/><text class="f-ts" x="180" y="181" text-anchor="middle">VM</text><rect class="f-box f-hot" x="246" y="76" width="100" height="118" rx="6"/><path class="f-acc" d="M246 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-ton" x="296" y="92" text-anchor="middle">esx03 · MAINT</text><text class="f-t" x="296" y="140" text-anchor="middle">VMs moved</text><text class="f-t" x="296" y="155" text-anchor="middle">off host</text><rect class="f-box" x="362" y="76" width="100" height="118" rx="6"/><path class="f-ink" d="M362 100V82a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v18z"/><text class="f-tinv" x="412" y="92" text-anchor="middle">esx04 · 7.0.3</text><rect class="f-tint" x="374" y="110" width="76" height="14" rx="3"/><text class="f-ts" x="412" y="121" text-anchor="middle">VM</text><rect class="f-tint" x="374" y="130" width="76" height="14" rx="3"/><text class="f-ts" x="412" y="141" text-anchor="middle">VM</text><rect class="f-tint" x="374" y="150" width="76" height="14" rx="3"/><text class="f-ts" x="412" y="161" text-anchor="middle">VM</text><path class="f-flow" d="M296 198C296 222 180 222 180 202"/><path class="f-arrow" d="M175 207l5-7 5 7"/><text class="f-tb" x="238" y="234" text-anchor="middle">vMotion</text></svg></div>
+<p class="note"><span class="pan-hint">Scroll sideways to see the full diagram. </span>Four of the eight hosts are shown. vMotion moves VMs off a host before it enters maintenance mode.</p></section>
+<section class="wide" id="video"><h2>Video walkthrough</h2>
+<video controls playsinline muted preload="none" width="1280" height="720" poster="/videos/vmware.jpg" src="/videos/vmware.mp4" aria-label="Eight hosts upgraded to vSphere 8, illustrated walkthrough"></video>
+<p class="note">Silent walkthrough, 24 seconds</p>
+<details><summary>Read the captions</summary><ol>
+<li>I upgraded ESXi and vCenter from version 7 to 8.</li>
+<li>After pre-checks, I used vMotion to move VMs off one host.</li>
+<li>I put that host into maintenance mode and upgraded ESXi.</li>
+<li>I checked each host before repeating the process on the next.</li>
+<li>The ESXi hosts and vCenter were running version 8.x.</li>
+</ol></details></section>
+<a class="next-case" href="/work/linux-automation/"><span class="kicker">Next case study</span><strong>Repeatable Linux builds at Verizon</strong></a>
+</main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2><p>I’m based in Chicago and open to infrastructure, systems administration and Azure roles.</p><div class="actions"><a href="mailto:Lnxsam.patel106@gmail.com">Lnxsam.patel106@gmail.com</a><a href="tel:+18033865624">803-386-5624</a><a href="https://www.linkedin.com/in/samarth-patel106" target="_blank" rel="noopener">LinkedIn ↗</a><a href="/Samarth_Patel_Resume.pdf">View résumé</a></div></div></footer>
+</body></html>

@@ -2,14 +2,6 @@
 const byId=id=>document.getElementById(id);
 const all=selector=>document.querySelectorAll(selector);
 const make=(tag,text,cls='')=>Object.assign(document.createElement(tag),{textContent:text,className:cls});
-const menu=document.querySelector('.menu');
-function showMenu(open){
-  menu.setAttribute('aria-expanded',String(open));
-  byId('nav').classList.toggle('open',open);
-}
-menu.onclick=()=>showMenu(!byId('nav').classList.contains('open'));
-document.addEventListener('click',e=>{if(!menu.contains(e.target))showMenu(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&byId('nav').classList.contains('open')){showMenu(false);menu.focus()}});
 all('dialog').forEach(d=>{
   d.querySelector('.close').onclick=()=>d.close();
   d.addEventListener('click',e=>{
@@ -25,74 +17,6 @@ byId('view-resume').onclick=e=>{
  byId('resume').showModal();
  byId('resume').scrollTop=0;
 };
-const cases={
- storage:['powerstore','What had to stay online','Production workloads needed to keep running as they moved to a new Dell PowerStore 500T array.',
- 'I agreed on maintenance windows with application and server owners, configured SAN zoning and created datastores. I then moved the workloads using live storage migration.',
- 'I migrated 45 TB of production workloads without service disruption.'],
- vmware:['vsphere','The constraint','The eight-host cluster ran 180+ virtual machines. They needed to stay online during the move from ESXi 7.0.3 to 8.x.',
- 'I ran pre-checks, used vMotion to move workloads off one host at a time and placed that host in maintenance mode. I validated each change before moving on.',
- 'I upgraded the production ESXi cluster and vCenter Server to 8.x.'],
- linux:['fleet','The environment','I supported more than 15,000 Unix and Linux servers at Verizon, including RHEL, CentOS, Solaris and AIX.',
- 'I used Red Hat Satellite and Kickstart for repeatable RHEL builds on virtual and physical servers. I wrote Ansible playbooks and Bash scripts for patching, user management and health checks.',
- 'The team spent less time on manual steps and built RHEL servers more consistently.']
-};
-const stories=Array.from(all('[data-story]'));
-const storyModal=byId('story'), video=byId('case-video'), videoStatus=byId('video-status');
-const videoInfo=videoStatus.textContent;
-// Repeat each caption below the player where in-frame text gets small.
-const captions = {
-  storage: ['I needed to move production workloads to Dell PowerStore 500T.', 'I scheduled the move with application and server owners.', 'I configured SAN zoning and created the new datastores.', 'I used live migration to move data between the two arrays.', 'I moved the workloads to PowerStore while services stayed online.'],
-  vmware: ['I upgraded ESXi and vCenter from version 7 to 8.', 'After pre-checks, I used vMotion to move VMs off one host.', 'I put that host into maintenance mode and upgraded ESXi.', 'I checked each host before repeating the process on the next.', 'The ESXi hosts and vCenter were running version 8.x.'],
-  linux: ['I supported a 24/7 Unix and Linux fleet at Verizon.', 'I used Red Hat Satellite and Kickstart to build RHEL servers.', 'I automated patching and configuration with Ansible and Bash.', 'My scripts also handled user management and routine health checks.', 'Automation reduced the manual work behind RHEL deployments.']
-};
-const caption=make('p','','mobile-caption');
-video.after(caption);
-video.addEventListener('timeupdate',()=>{
- const lines=captions[video.dataset.case];
- if(!lines)return;
- const next=lines[Math.min(4, Math.floor(video.currentTime/4.8))];
- if(caption.textContent!==next)caption.textContent=next;
-});
-
-// Native dialog close covers the button, backdrop and Escape.
-storyModal.addEventListener('close',()=>{
- if(storyModal.open)return;
- video.pause();
- video.removeAttribute('src');
- video.load();
-});
-video.addEventListener('playing',()=>videoStatus.textContent=videoInfo);
-video.addEventListener('error',()=>videoStatus.textContent='Video unavailable');
-
-function showCase(button){
- const [key,heading,context,method,result]=cases[button.dataset.story];
- byId('case-kicker').textContent=button.querySelector('.kicker').textContent;
- byId('case-title').textContent=button.querySelector('strong').textContent;
- byId('case-diagram').open=false;
- byId('case-figure').replaceChildren(byId('figure-'+key).content.cloneNode(true));
- byId('case-copy').replaceChildren(make('h3',heading),make('p',context),
-  make('h3','What I did'),make('p',method),make('p',result,'outcome'));
- byId('next').onclick=()=>showCase(stories[(stories.indexOf(button)+1)%stories.length]);
-
- videoStatus.textContent=videoInfo;
- const link=byId('video-link');
- link.href=button.dataset.video;
- video.poster=button.querySelector('img').getAttribute('src');
- if(!storyModal.open)storyModal.showModal();
- byId('case-title').focus({preventScroll:true});
- storyModal.scrollTop=0;
-
- // Keep play inside the click and let a new source replace the previous clip.
- video.dataset.case=button.dataset.story;
- caption.textContent=captions[button.dataset.story][0];
- video.muted=true;
- video.src=link.href;
- video.play().catch(error=>{
-  if(error.name==='NotAllowedError')videoStatus.textContent='Press play to start';
- });
-}
-stories.forEach(b=>b.onclick=()=>showCase(b));
-
 // Old application links all open the same profile.
 function followLink(){
  const key=location.hash.slice(1);
@@ -130,14 +54,9 @@ async function openRack(){
  }
 }
 all('[data-open]').forEach(b=>b.onclick=()=>{
- if(byId('nav').classList.contains('open')){showMenu(false);menu.focus()}
  const d=byId(b.dataset.open);
  d.showModal();
  if(d.id==='rack-dialog')openRack();
-});
-// Preserve a keyboard route back to navigation on small screens.
-byId('nav').addEventListener('focusout',event=>{
- if(event.relatedTarget && !byId('nav').contains(event.relatedTarget) && event.relatedTarget!==menu)showMenu(false);
 });
 byId('copy-email').onclick=async ()=>{
  const msg=byId('copied');
